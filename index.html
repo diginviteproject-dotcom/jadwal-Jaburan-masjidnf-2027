@@ -6,7 +6,7 @@
   <title>Jadwal Jaburan Tarawih Ramadan 2027 — Masjid Nurul Firdaus</title>
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Google Fonts: Plus Jakarta Sans & Amiri (for subtle Islamic accent) -->
+  <!-- Google Fonts: Plus Jakarta Sans & Amiri -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -14,20 +14,17 @@
     :root {
       --emerald-deep: #0B3B35;
       --emerald-main: #0E4D45;
-      --emerald-light: #15665C;
       --gold: #D4AF37;
-      --gold-soft: #F3E5AB;
+      --bg-light: #F4F7F6;
     }
 
     body {
       font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-      background-color: #092E29;
+      background-color: var(--bg-light);
       background-image:
-        radial-gradient(circle at 15% 15%, rgba(212, 175, 55, 0.12) 0%, transparent 40%),
-        radial-gradient(circle at 85% 85%, rgba(21, 102, 92, 0.35) 0%, transparent 45%),
-        linear-gradient(135deg, #072622 0%, #0E4D45 50%, #0B3B35 100%);
-      background-attachment: fixed;
-      color: #F8FAF9;
+        radial-gradient(circle at 0% 0%, rgba(14, 77, 69, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 100% 100%, rgba(212, 175, 55, 0.10) 0%, transparent 40%);
+      color: #0F2A26;
       min-height: 100vh;
     }
 
@@ -35,96 +32,55 @@
       font-family: 'Amiri', serif;
     }
 
-    /* Subtle geometric Islamic lattice overlay */
-    .islamic-pattern {
-      background-image: radial-gradient(rgba(212, 175, 55, 0.14) 1px, transparent 1px);
-      background-size: 28px 28px;
-    }
-
-    .gold-border {
-      border-color: rgba(212, 175, 55, 0.42);
-    }
-
-    .gold-text {
-      color: #E7C861;
-    }
-
-    .glass-card {
-      background: rgba(11, 59, 53, 0.72);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border: 1px solid rgba(212, 175, 55, 0.32);
-    }
-
+    /* Hero card with deep emerald Islamic gradient & gold accent */
     .hero-card {
-      background: linear-gradient(160deg, rgba(21, 102, 92, 0.88) 0%, rgba(11, 59, 53, 0.96) 100%);
-      border: 2px solid rgba(212, 175, 55, 0.65);
-      box-shadow: 0 24px 60px -12px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(212, 175, 55, 0.15) inset;
+      background: linear-gradient(155deg, #0E4D45 0%, #0B3B35 65%, #072A25 100%);
+      border: 2px solid rgba(212, 175, 55, 0.72);
+      box-shadow: 0 18px 40px -15px rgba(11, 59, 53, 0.45);
     }
 
-    .name-pill {
-      background: linear-gradient(180deg, rgba(255, 255, 255, 0.10) 0%, rgba(255, 255, 255, 0.04) 100%);
-      border: 1px solid rgba(212, 175, 55, 0.38);
-      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+    .name-card-today {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0.06) 100%);
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      transition: transform 0.18s ease, border-color 0.18s ease;
     }
 
-    .name-pill:hover {
+    .name-card-today:hover {
       transform: translateY(-2px);
-      border-color: rgba(231, 200, 97, 0.85);
-      background: linear-gradient(180deg, rgba(212, 175, 55, 0.18) 0%, rgba(255, 255, 255, 0.06) 100%);
+      border-color: rgba(243, 229, 171, 0.9);
     }
 
-    /* Smooth accordion */
-    .table-wrapper {
-      max-height: 520px;
-      overflow-y: auto;
-    }
-
-    .table-wrapper::-webkit-scrollbar {
-      width: 8px;
-      height: 8px;
-    }
-    .table-wrapper::-webkit-scrollbar-track {
-      background: rgba(11, 59, 53, 0.6);
-      border-radius: 999px;
-    }
-    .table-wrapper::-webkit-scrollbar-thumb {
-      background: rgba(212, 175, 55, 0.5);
-      border-radius: 999px;
-    }
-    .table-wrapper::-webkit-scrollbar-thumb:hover {
-      background: rgba(212, 175, 55, 0.8);
+    .soft-card {
+      background: #FFFFFF;
+      border: 1px solid rgba(14, 77, 69, 0.14);
+      box-shadow: 0 10px 28px -12px rgba(11, 59, 53, 0.12);
     }
 
     @keyframes fadeSlide {
-      from { opacity: 0; transform: translateY(8px); }
+      from { opacity: 0; transform: translateY(6px); }
       to { opacity: 1; transform: translateY(0); }
     }
     .animate-fade-slide {
-      animation: fadeSlide 0.35s ease-out both;
+      animation: fadeSlide 0.28s ease-out both;
     }
   </style>
 </head>
-<body class="islamic-pattern antialiased selection:bg-[#D4AF37] selection:text-[#0B3B35]">
+<body class="antialiased selection:bg-[#D4AF37] selection:text-[#0B3B35]">
 
-  <!-- Main Container -->
-  <div class="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-5 sm:py-8">
+  <!-- Main Wrapper (Mobile-First) -->
+  <div class="w-full max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-4 sm:py-7">
 
-    <!-- HEADER: Masjid Branding & Live Clock -->
-    <header class="flex flex-col md:flex-row items-center justify-between gap-4 pb-5 mb-5 border-b gold-border">
-      <div class="flex items-center gap-4 text-center md:text-left">
-        <!-- Inline SVG Mosque Emblem -->
-        <div class="flex-shrink-0 w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-[#0B3B35] border-2 border-[#D4AF37] flex items-center justify-center shadow-lg">
-          <svg viewBox="0 0 64 64" class="w-10 h-10 sm:w-11 sm:h-11" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <!-- Crescent -->
+    <!-- HEADER -->
+    <header class="flex flex-col sm:flex-row items-center justify-between gap-3 pb-4 mb-4 border-b border-[#0E4D45]/15">
+      <div class="flex items-center gap-3.5 text-center sm:text-left">
+        <!-- Mosque SVG Emblem -->
+        <div class="flex-shrink-0 w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-[#0B3B35] border-2 border-[#D4AF37] flex items-center justify-center shadow-md">
+          <svg viewBox="0 0 64 64" class="w-8 h-8 sm:w-9 sm:h-9" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
             <path d="M35.5 7.5C32.2 8.2 29.8 11.1 29.8 14.5C29.8 18.4 33 21.6 36.9 21.6C38.1 21.6 39.2 21.3 40.2 20.8C38.8 22.8 36.4 24.1 33.7 24.1C29.2 24.1 25.6 20.5 25.6 16C25.6 11.8 28.8 8.3 32.9 7.9C33.8 7.6 34.7 7.5 35.5 7.5Z" fill="#D4AF37"/>
-            <!-- Main Dome -->
             <path d="M18 39C18 28.5 24.3 22 32 22C39.7 22 46 28.5 46 39H18Z" fill="#D4AF37" fill-opacity="0.95"/>
             <rect x="31" y="18" width="2" height="5" fill="#D4AF37"/>
-            <!-- Base & Arch -->
             <rect x="14" y="39" width="36" height="16" rx="2" fill="#15665C" stroke="#D4AF37" stroke-width="2"/>
             <path d="M27 55V47C27 44.2 29.2 42 32 42C34.8 42 37 44.2 37 47V55H27Z" fill="#0B3B35" stroke="#D4AF37" stroke-width="1.8"/>
-            <!-- Minarets -->
             <rect x="7" y="29" width="6" height="26" rx="1" fill="#15665C" stroke="#D4AF37" stroke-width="1.8"/>
             <path d="M7 29L10 22L13 29H7Z" fill="#D4AF37"/>
             <rect x="51" y="29" width="6" height="26" rx="1" fill="#15665C" stroke="#D4AF37" stroke-width="1.8"/>
@@ -132,226 +88,201 @@
           </svg>
         </div>
         <div>
-          <p class="font-arabic text-lg sm:text-xl gold-text tracking-wide leading-tight">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
-          <h1 class="text-xl sm:text-2xl lg:text-3xl font-extrabold tracking-tight text-white">
+          <p class="font-arabic text-base sm:text-lg text-[#0E4D45] leading-tight font-bold">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
+          <h1 class="text-xl sm:text-2xl font-extrabold tracking-tight text-[#0B3B35]">
             Masjid Nurul Firdaus
           </h1>
-          <p class="text-xs sm:text-sm text-emerald-100/85 font-medium">
-            Perumahan Griya Geneng Duwur Asri, Gemolong • Jaburan Tarawih Ramadan 2027
+          <p class="text-xs sm:text-sm text-[#0E4D45]/80 font-medium">
+            Griya Geneng Duwur Asri, Gemolong • Jaburan Tarawih 2027
           </p>
         </div>
       </div>
 
-      <!-- Live Clock & Isbat Indicator -->
-      <div class="flex flex-col items-center md:items-end gap-1.5">
-        <div id="liveClock" class="text-lg sm:text-xl font-bold gold-text tabular-nums tracking-wide bg-[#0B3B35]/80 px-4 py-1.5 rounded-xl border gold-border">
+      <!-- Live Clock -->
+      <div class="flex flex-col items-center sm:items-end">
+        <div id="liveClock" class="text-base sm:text-lg font-extrabold text-[#0B3B35] tabular-nums bg-white px-3.5 py-1 rounded-xl border border-[#D4AF37]/60 shadow-sm">
           --:--:-- WIB
         </div>
-        <div id="liveDateText" class="text-xs text-emerald-100/80 font-medium">
+        <p id="liveDateText" class="text-[11px] sm:text-xs text-[#0E4D45]/75 font-medium mt-1">
           Memuat tanggal perangkat...
-        </div>
+        </p>
       </div>
     </header>
 
-    <!-- PREVIEW MODE BANNER (Hidden automatically when device date is within Ramadan 2027) -->
-    <div id="previewBanner" class="hidden mb-5 rounded-2xl border border-amber-300/50 bg-amber-500/15 px-4 py-3 flex flex-col sm:flex-row items-center justify-between gap-2 text-amber-100">
-      <div class="flex items-center gap-2.5 text-sm font-medium text-center sm:text-left">
-        <svg class="w-5 h-5 text-amber-300 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+    <!-- PREVIEW BANNER (Auto-hidden when current device date is inside Ramadan 2027) -->
+    <div id="previewBanner" class="hidden mb-4 rounded-2xl border border-[#D4AF37]/70 bg-[#FFF9E6] px-4 py-3 flex flex-col sm:flex-row items-center justify-between gap-2 text-[#5C4600]">
+      <div class="flex items-start sm:items-center gap-2 text-xs sm:text-sm font-medium text-center sm:text-left">
+        <svg class="w-5 h-5 text-[#B8901F] flex-shrink-0 mt-0.5 sm:mt-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
         </svg>
         <span id="previewBannerText">
-          <strong>Mode Pratinjau (Di luar rentang Ramadan 2027)</strong> — Menampilkan Malam 1 (Minggu, 7 Feb 2027) sebagai default.
+          <strong>Pratinjau / Belum Masuk Ramadan</strong> — Menampilkan Malam 1 sebagai default.
         </span>
       </div>
-      <span id="isbatStatusBadge" class="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-amber-400/20 text-amber-200 border border-amber-300/40 whitespace-nowrap">
+      <span id="isbatBadge" class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-[#D4AF37]/20 text-[#5C4600] border border-[#D4AF37]/50 whitespace-nowrap">
         1 Ramadan: 8 Feb 2027
       </span>
     </div>
 
-    <!-- CONTROLS BAR: Simulation Selector & Isbat Toggle -->
-    <section class="glass-card rounded-2xl p-3 sm:p-4 mb-6 flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-3">
-      <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2">
-        <button id="prevBtn" type="button" class="px-3.5 py-2.5 rounded-xl bg-[#0B3B35] hover:bg-[#15665C] active:scale-95 border gold-border text-sm font-semibold text-white transition flex items-center gap-1.5 cursor-pointer">
-          <svg class="w-4 h-4 gold-text" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
-          Sebelumnya
+    <!-- DYNAMIC NAVIGATION BAR (Thumb-friendly for Mobile) -->
+    <section class="soft-card rounded-2xl p-3 sm:p-4 mb-5 space-y-3">
+      <!-- Row 1: Prev | Dropdown | Next -->
+      <div class="grid grid-cols-12 gap-2 items-center">
+        <button id="prevBtn" type="button" aria-label="Malam Sebelumnya" class="col-span-3 sm:col-span-2 h-11 sm:h-12 rounded-xl bg-[#0B3B35] hover:bg-[#0E4D45] active:scale-95 text-white font-bold text-sm flex items-center justify-center gap-1 transition cursor-pointer">
+          <svg class="w-5 h-5 text-[#D4AF37]" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+          <span class="hidden sm:inline">Prev</span>
         </button>
 
-        <div class="relative flex-1 sm:flex-none min-w-[210px]">
+        <div class="col-span-6 sm:col-span-8 relative">
           <label for="nightSelect" class="sr-only">Pilih Malam Tarawih</label>
-          <select id="nightSelect" class="w-full appearance-none px-4 py-2.5 pr-9 rounded-xl bg-[#072622] border border-[#D4AF37]/60 text-sm font-bold text-[#F3E5AB] focus:outline-none focus:ring-2 focus:ring-[#D4AF37] cursor-pointer">
+          <select id="nightSelect" class="w-full h-11 sm:h-12 appearance-none px-3.5 pr-9 rounded-xl bg-[#F4F7F6] border border-[#0E4D45]/25 text-xs sm:text-sm font-bold text-[#0B3B35] focus:outline-none focus:ring-2 focus:ring-[#D4AF37] cursor-pointer">
             <!-- Populated by JS -->
           </select>
-          <svg class="w-4 h-4 gold-text pointer-events-none absolute right-3 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          <svg class="w-4 h-4 text-[#0E4D45] pointer-events-none absolute right-3 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
         </div>
 
-        <button id="nextBtn" type="button" class="px-3.5 py-2.5 rounded-xl bg-[#0B3B35] hover:bg-[#15665C] active:scale-95 border gold-border text-sm font-semibold text-white transition flex items-center gap-1.5 cursor-pointer">
-          Berikutnya
-          <svg class="w-4 h-4 gold-text" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+        <button id="nextBtn" type="button" aria-label="Malam Berikutnya" class="col-span-3 sm:col-span-2 h-11 sm:h-12 rounded-xl bg-[#0B3B35] hover:bg-[#0E4D45] active:scale-95 text-white font-bold text-sm flex items-center justify-center gap-1 transition cursor-pointer">
+          <span class="hidden sm:inline">Next</span>
+          <svg class="w-5 h-5 text-[#D4AF37]" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
         </button>
       </div>
 
-      <div class="flex flex-wrap items-center justify-center lg:justify-end gap-2.5">
-        <button id="todayBtn" type="button" class="px-3.5 py-2.5 rounded-xl bg-emerald-900/80 hover:bg-emerald-800 border border-emerald-400/40 text-xs sm:text-sm font-semibold text-emerald-100 transition cursor-pointer">
-          Kembali ke Hari Ini
+      <!-- Row 2: Back to Today & Isbat +1 Day Toggle -->
+      <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-2 pt-2 border-t border-[#0E4D45]/10">
+        <button id="todayBtn" type="button" class="h-10 px-4 rounded-xl bg-[#0E4D45]/10 hover:bg-[#0E4D45]/20 active:scale-95 text-[#0B3B35] font-bold text-xs sm:text-sm transition cursor-pointer flex items-center justify-center gap-1.5">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+          Ke Hari Ini
         </button>
 
-        <!-- Toggle Geser +1 Hari (Sidang Isbat) -->
-        <label class="flex items-center gap-2.5 px-3.5 py-2 rounded-xl bg-[#072622] border gold-border cursor-pointer select-none hover:border-[#D4AF37] transition">
-          <input id="isbatToggle" type="checkbox" class="sr-only peer" />
-          <div class="relative w-10 h-5 bg-emerald-950 rounded-full peer border border-emerald-700 peer-checked:bg-[#D4AF37] after:content-[''] after:absolute after:top-0.5 after:left-0.5 after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:after:translate-x-5"></div>
-          <span class="text-xs sm:text-sm font-semibold text-[#F3E5AB] whitespace-nowrap">
+        <label class="flex items-center justify-between sm:justify-start gap-2.5 h-10 px-3.5 rounded-xl bg-[#F4F7F6] border border-[#0E4D45]/15 cursor-pointer select-none">
+          <span class="text-xs sm:text-sm font-semibold text-[#0B3B35]">
             Geser +1 Hari (Sidang Isbat)
           </span>
+          <input id="isbatToggle" type="checkbox" class="sr-only peer" />
+          <div class="relative w-10 h-5 bg-gray-300 rounded-full peer peer-checked:bg-[#D4AF37] after:content-[''] after:absolute after:top-0.5 after:left-0.5 after:bg-white after:rounded-full after:h-4 after:w-4 after:shadow after:transition-all peer-checked:after:translate-x-5"></div>
         </label>
       </div>
     </section>
 
-    <!-- HERO SECTION: JATAH HARI INI (Tulisan Sangat Besar) -->
-    <main class="space-y-6">
-      <section id="todayHero" class="hero-card rounded-3xl p-6 sm:p-8 lg:p-10 text-center relative overflow-hidden animate-fade-slide">
-        <!-- Decorative Corner Accents -->
-        <div class="pointer-events-none absolute -top-10 -left-10 w-36 h-36 rounded-full border-[18px] border-[#D4AF37]/10"></div>
-        <div class="pointer-events-none absolute -bottom-10 -right-10 w-44 h-44 rounded-full border-[20px] border-[#D4AF37]/10"></div>
+    <!-- MAIN CONTENT: TODAY & TOMORROW -->
+    <main class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-5 mb-6">
 
-        <!-- Badge Malam Tarawih & Tanggal -->
-        <div class="inline-flex flex-wrap items-center justify-center gap-2 sm:gap-3 px-4 py-1.5 rounded-full bg-[#D4AF37]/20 border border-[#D4AF37]/60 mb-4">
-          <span id="todayNightBadge" class="text-sm sm:text-base font-extrabold uppercase tracking-wider text-[#F3E5AB]">
-            Malam 1
-          </span>
+      <!-- KARTU HARI INI (Tulisan Sangat Besar & Kontras Tinggi) -->
+      <section class="lg:col-span-8 hero-card rounded-3xl p-5 sm:p-7 text-center relative overflow-hidden animate-fade-slide">
+        <!-- Decorative Rings -->
+        <div class="pointer-events-none absolute -top-12 -right-12 w-40 h-40 rounded-full border-[18px] border-[#D4AF37]/10"></div>
+        <div class="pointer-events-none absolute -bottom-12 -left-12 w-44 h-44 rounded-full border-[20px] border-[#D4AF37]/10"></div>
+
+        <!-- Night & Date Pill -->
+        <div class="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-1.5 rounded-full bg-[#D4AF37]/20 border border-[#D4AF37]/60 mb-3 relative z-10">
+          <span id="todayNightBadge" class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-[#F3E5AB]">Malam 1</span>
           <span class="w-1.5 h-1.5 rounded-full bg-[#D4AF37]"></span>
-          <span id="todayDateDisplay" class="text-sm sm:text-base font-semibold text-white">
-            Minggu, 7 Feb 2027
-          </span>
+          <span id="todayDateDisplay" class="text-xs sm:text-sm font-semibold text-white">Minggu, 7 Feb 2027</span>
         </div>
 
-        <h2 class="text-sm sm:text-base md:text-lg font-bold uppercase tracking-[0.22em] text-emerald-200/90 mb-5">
-          Jatah Jaburan Tarawih Hari Ini
+        <h2 class="text-xs sm:text-sm font-bold uppercase tracking-[0.22em] text-emerald-100/90 mb-4 relative z-10">
+          Jatah Jaburan Hari Ini
         </h2>
 
-        <!-- 3 Petugas Cards (HUGE Typography for Mosque TV / Monitor) -->
-        <div id="todayNamesGrid" class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5 relative z-10">
+        <!-- 3 Petugas Cards -->
+        <div id="todayNamesGrid" class="flex flex-col sm:grid sm:grid-cols-3 gap-3 sm:gap-4 relative z-10">
           <!-- Populated dynamically -->
         </div>
 
-        <p class="mt-6 text-xs sm:text-sm text-emerald-100/80 font-medium">
-          Jazakumullahu Khairan Katsiran atas partisipasi & keikhlasannya menyediakan jaburan jamaah tarawih.
+        <p class="mt-5 text-xs text-emerald-100/80 font-medium relative z-10">
+          Estimasi membawa jaburan <strong>± 15 pcs per nama</strong> (lebih diperbolehkan).
         </p>
       </section>
 
-      <!-- BESOKNYA SECTION: JATAH BESOK -->
-      <section id="tomorrowCard" class="glass-card rounded-3xl p-5 sm:p-7 animate-fade-slide">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 mb-4 border-b border-white/10">
-          <div class="flex items-center gap-3">
-            <div class="w-10 h-10 rounded-xl bg-[#D4AF37]/20 border border-[#D4AF37]/50 flex items-center justify-center">
-              <svg class="w-5 h-5 gold-text" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
-              </svg>
-            </div>
+      <!-- KARTU BESOK (Di bawah pada HP, berdampingan pada desktop) -->
+      <section class="lg:col-span-4 soft-card rounded-3xl p-5 sm:p-6 flex flex-col justify-between animate-fade-slide">
+        <div>
+          <div class="flex items-center justify-between gap-2 pb-3 mb-3.5 border-b border-[#0E4D45]/10">
             <div>
-              <h3 class="text-base sm:text-lg font-bold uppercase tracking-wider gold-text leading-tight">
-                Persiapan Jatah Besok
+              <span class="inline-block text-[10px] font-bold uppercase tracking-widest text-[#B8901F] mb-0.5">Pengingat H-1</span>
+              <h3 class="text-base sm:text-lg font-extrabold text-[#0B3B35] leading-tight">
+                Jatah Besok
               </h3>
-              <p id="tomorrowMeta" class="text-xs sm:text-sm text-emerald-100/85 font-medium">
+              <p id="tomorrowMeta" class="text-xs font-semibold text-[#0E4D45]/75 mt-0.5">
                 Malam 2 • Senin, 8 Feb 2027
               </p>
             </div>
-          </div>
-          <span class="self-start sm:self-center text-xs font-semibold px-3 py-1 rounded-full bg-emerald-900/90 text-emerald-200 border border-emerald-500/30">
-            Pengingat H-1
-          </span>
-        </div>
-
-        <div id="tomorrowNamesGrid" class="grid grid-cols-1 md:grid-cols-3 gap-3 sm:gap-4">
-          <!-- Populated dynamically -->
-        </div>
-      </section>
-
-      <!-- FULL SCHEDULE & SEARCH SECTION (Collapsible / Accordion) -->
-      <section class="glass-card rounded-3xl overflow-hidden">
-        <button id="toggleScheduleBtn" type="button" aria-expanded="false" class="w-full px-5 sm:px-7 py-4 sm:py-5 flex items-center justify-between gap-4 text-left hover:bg-white/5 transition cursor-pointer">
-          <div class="flex items-center gap-3">
-            <div class="w-10 h-10 rounded-xl bg-emerald-800/80 border gold-border flex items-center justify-center flex-shrink-0">
-              <svg class="w-5 h-5 gold-text" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 10h16M4 14h16M4 18h16"/>
+            <div class="w-10 h-10 rounded-xl bg-[#0B3B35] flex items-center justify-center flex-shrink-0">
+              <svg class="w-5 h-5 text-[#D4AF37]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
               </svg>
             </div>
-            <div>
-              <h3 class="text-base sm:text-lg font-bold text-white">
-                Jadwal Lengkap 30 Malam &amp; Pencarian Nama
-              </h3>
-              <p class="text-xs sm:text-sm text-emerald-200/80">
-                Ketuk untuk membuka/menutup tabel lengkap dan cari jadwal giliran warga
-              </p>
-            </div>
-          </div>
-          <div class="flex items-center gap-2">
-            <span id="toggleLabel" class="hidden sm:inline text-xs font-bold uppercase tracking-wider gold-text">Buka Tabel</span>
-            <svg id="toggleChevron" class="w-5 h-5 gold-text transition-transform duration-300" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
-            </svg>
-          </div>
-        </button>
-
-        <div id="schedulePanel" class="hidden border-t gold-border px-4 sm:px-7 py-5">
-          <!-- Search Box -->
-          <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 mb-4">
-            <div class="relative flex-1 max-w-md">
-              <svg class="w-5 h-5 text-emerald-300/80 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 105.1 5.1a7.5 7.5 0 0011.55 11.55z"/>
-              </svg>
-              <input id="searchInput" type="search" placeholder="Cari nama warga atau no. rumah (misal: Reza, 34, Blok 1)..." class="w-full pl-11 pr-4 py-2.5 rounded-xl bg-[#072622] border border-[#D4AF37]/40 text-sm text-white placeholder-emerald-200/50 focus:outline-none focus:ring-2 focus:ring-[#D4AF37]" />
-            </div>
-            <p id="searchResultCount" class="text-xs sm:text-sm text-emerald-200/85 font-medium">
-              Menampilkan 30 malam
-            </p>
           </div>
 
-          <!-- Responsive Table -->
-          <div class="table-wrapper rounded-2xl border border-white/10">
-            <table class="w-full text-left border-collapse min-w-[680px]">
-              <thead class="sticky top-0 z-10 bg-[#072622] text-[#F3E5AB] text-xs uppercase tracking-wider border-b gold-border">
-                <tr>
-                  <th class="py-3.5 px-4 font-bold">Malam</th>
-                  <th class="py-3.5 px-4 font-bold">Hari / Tanggal</th>
-                  <th class="py-3.5 px-4 font-bold">Petugas 1</th>
-                  <th class="py-3.5 px-4 font-bold">Petugas 2</th>
-                  <th class="py-3.5 px-4 font-bold">Petugas 3</th>
-                </tr>
-              </thead>
-              <tbody id="scheduleTableBody" class="divide-y divide-white/10 text-sm">
-                <!-- Populated by JS -->
-              </tbody>
-            </table>
+          <div id="tomorrowNamesGrid" class="space-y-2.5">
+            <!-- Populated dynamically -->
           </div>
-          <p class="mt-3 text-xs text-emerald-200/70">
-            * Ketuk salah satu baris pada tabel untuk langsung menampilkannya di layar utama di atas.
-          </p>
         </div>
+
+        <p class="mt-4 pt-3 border-t border-[#0E4D45]/10 text-[11px] sm:text-xs text-[#0E4D45]/70 font-medium text-center">
+          Mohon persiapkan lebih awal agar jamaah tarawih terlayani dengan baik.
+        </p>
       </section>
     </main>
 
-    <!-- FOOTER: Important Notes -->
-    <footer class="mt-8 pt-5 border-t gold-border text-center sm:text-left">
-      <div class="glass-card rounded-2xl p-4 sm:p-5 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
-        <div class="space-y-1.5 text-xs sm:text-sm text-emerald-100/90">
-          <p class="font-bold gold-text uppercase tracking-wider text-xs">Catatan Penting</p>
-          <ul class="space-y-1 list-disc list-inside text-emerald-100/85">
-            <li>Estimasi setiap nama membawa jaburan/makanan sejumlah <strong>± 15 pcs</strong> (jumlah lebih diperbolehkan).</li>
-            <li>Tanggal mengacu pada perkiraan 1 Ramadan 1448 H (8 Feb 2027); jika sidang isbat menetapkan <strong>9 Feb 2027</strong>, aktifkan tombol <em>"Geser +1 Hari (Sidang Isbat)"</em>.</li>
-          </ul>
+    <!-- FULL SCHEDULE & SEARCH (Mobile Card-List Accordion, Zero Horizontal Scroll) -->
+    <section class="soft-card rounded-3xl overflow-hidden mb-6">
+      <button id="toggleScheduleBtn" type="button" aria-expanded="false" class="w-full px-5 py-4 flex items-center justify-between gap-3 text-left hover:bg-[#0E4D45]/5 transition cursor-pointer">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-[#0B3B35] flex items-center justify-center flex-shrink-0">
+            <svg class="w-5 h-5 text-[#D4AF37]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 105.1 5.1a7.5 7.5 0 0011.55 11.55z"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-sm sm:text-base font-extrabold text-[#0B3B35]">
+              Cari Nama &amp; Jadwal Lengkap 30 Malam
+            </h3>
+            <p class="text-xs text-[#0E4D45]/75">
+              Format kartu rapi untuk HP (tanpa geser ke samping)
+            </p>
+          </div>
         </div>
-        <div class="text-xs text-emerald-200/75 md:text-right flex-shrink-0">
-          <p class="font-semibold text-white">Takmir Masjid Nurul Firdaus</p>
-          <p>Griya Geneng Duwur Asri, Gemolong</p>
+        <svg id="toggleChevron" class="w-5 h-5 text-[#0B3B35] transition-transform duration-300 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+        </svg>
+      </button>
+
+      <div id="schedulePanel" class="hidden border-t border-[#0E4D45]/10 px-4 sm:px-5 py-4">
+        <!-- Search Input -->
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-2 mb-4">
+          <div class="relative flex-1">
+            <svg class="w-4 h-4 text-[#0E4D45]/60 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 105.1 5.1a7.5 7.5 0 0011.55 11.55z"/>
+            </svg>
+            <input id="searchInput" type="search" placeholder="Ketik nama warga atau no. rumah (misal: Reza, Arif, 34)..." class="w-full h-11 pl-10 pr-4 rounded-xl bg-[#F4F7F6] border border-[#0E4D45]/20 text-sm text-[#0B3B35] placeholder-[#0E4D45]/50 focus:outline-none focus:ring-2 focus:ring-[#D4AF37]" />
+          </div>
+          <span id="searchCount" class="text-xs font-semibold text-[#0E4D45]/75 text-right sm:whitespace-nowrap">
+            30 malam
+          </span>
+        </div>
+
+        <!-- Mobile-Friendly Card List (Grid on larger screens) -->
+        <div id="scheduleList" class="grid grid-cols-1 md:grid-cols-2 gap-3 max-h-[520px] overflow-y-auto pr-1">
+          <!-- Populated by JS -->
         </div>
       </div>
+    </section>
+
+    <!-- FOOTER NOTES -->
+    <footer class="soft-card rounded-2xl p-4 sm:p-5 text-xs sm:text-sm text-[#0E4D45]/85 space-y-2">
+      <p class="font-extrabold text-[#0B3B35] uppercase tracking-wider text-xs">Catatan Penting</p>
+      <ul class="list-disc list-inside space-y-1">
+        <li>Estimasi setiap nama membawa makanan/jaburan sejumlah <strong>± 15 pcs</strong> (jumlah lebih diperbolehkan).</li>
+        <li>Tanggal mengacu pada perkiraan 1 Ramadan 1448 H (8 Feb 2027); jika sidang isbat menetapkan <strong>9 Feb 2027</strong>, aktifkan tombol <em>"Geser +1 Hari"</em> di atas.</li>
+        <li>Jika Ramadan berlangsung 29 hari, <strong>Malam 30 (Opsional)</strong> ditiadakan atau dialihkan menjadi konsumsi malam takbiran.</li>
+      </ul>
     </footer>
 
   </div>
 
-  <!-- Application Script -->
   <script>
-    // Complete Schedule Data (exact revised data from document)
+    // Exact Schedule Data (Malam 1 - Malam 30)
     const SCHEDULE_DATA = [
       { night: "Malam 1", date: "2027-02-07", members: ["Bpk. Reza (02)", "Bpk. Nur (34)", "Mas Tegar (03)"] },
       { night: "Malam 2", date: "2027-02-08", members: ["Bpk. Nardi (36)", "Ibu Desti (04)", "Bpk. Qomar (38)"] },
@@ -388,21 +319,20 @@
     const ID_DAYS = ["Minggu", "Senin", "Selasa", "Rabu", "Kamis", "Jumat", "Sabtu"];
     const ID_MONTHS = ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"];
 
-    // State
     let selectedIndex = 0;
     let isbatOffsetDays = 0;
     let isOutOfRange = false;
 
-    // DOM Elements
+    // Elements
     const liveClockEl = document.getElementById("liveClock");
     const liveDateTextEl = document.getElementById("liveDateText");
     const previewBannerEl = document.getElementById("previewBanner");
     const previewBannerTextEl = document.getElementById("previewBannerText");
-    const isbatStatusBadgeEl = document.getElementById("isbatStatusBadge");
+    const isbatBadgeEl = document.getElementById("isbatBadge");
 
-    const nightSelectEl = document.getElementById("nightSelect");
     const prevBtn = document.getElementById("prevBtn");
     const nextBtn = document.getElementById("nextBtn");
+    const nightSelectEl = document.getElementById("nightSelect");
     const todayBtn = document.getElementById("todayBtn");
     const isbatToggle = document.getElementById("isbatToggle");
 
@@ -416,14 +346,12 @@
     const toggleScheduleBtn = document.getElementById("toggleScheduleBtn");
     const schedulePanel = document.getElementById("schedulePanel");
     const toggleChevron = document.getElementById("toggleChevron");
-    const toggleLabel = document.getElementById("toggleLabel");
     const searchInput = document.getElementById("searchInput");
-    const searchResultCount = document.getElementById("searchResultCount");
-    const scheduleTableBody = document.getElementById("scheduleTableBody");
+    const searchCount = document.getElementById("searchCount");
+    const scheduleList = document.getElementById("scheduleList");
 
-    // Date Helpers
-    function parseISODate(isoStr) {
-      const [y, m, d] = isoStr.split("-").map(Number);
+    function parseISODate(iso) {
+      const [y, m, d] = iso.split("-").map(Number);
       return new Date(y, m - 1, d);
     }
 
@@ -444,266 +372,225 @@
       return `${y}-${m}-${d}`;
     }
 
-    function getShiftedDateObj(baseIso) {
-      return addDays(parseISODate(baseIso), isbatOffsetDays);
+    function getShiftedDate(iso) {
+      return addDays(parseISODate(iso), isbatOffsetDays);
     }
 
-    // Parse "Bpk. Reza (02)" -> { name: "Bpk. Reza", house: "No. 02" }
     function parseMember(raw) {
       const match = raw.match(/^(.*?)\s*\(([^)]+)\)\s*$/);
-      if (match) {
-        return {
-          name: match[1].trim(),
-          house: `Rumah ${match[2].trim()}`
-        };
-      }
+      if (match) return { name: match[1].trim(), house: `No. ${match[2].trim()}` };
       return { name: raw, house: "" };
     }
 
-    // Escape HTML to avoid any injection issues
     function escapeHtml(str) {
       return str.replace(/[&<>"']/g, (c) => ({
         "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
       }[c]));
     }
 
-    // Detect if device date falls in Ramadan 2027 schedule range
     function detectTodayIndex() {
-      const now = new Date();
-      const todayIso = toISODate(now);
-      const foundIndex = SCHEDULE_DATA.findIndex((item) => {
-        return toISODate(getShiftedDateObj(item.date)) === todayIso;
-      });
-      if (foundIndex !== -1) {
+      const todayIso = toISODate(new Date());
+      const idx = SCHEDULE_DATA.findIndex((item) => toISODate(getShiftedDate(item.date)) === todayIso);
+      if (idx !== -1) {
         isOutOfRange = false;
-        return foundIndex;
+        return idx;
       }
       isOutOfRange = true;
-      return 0; // Default to Malam 1
+      return 0;
     }
 
-    // Update live clock
     function updateClock() {
       const now = new Date();
       const hh = String(now.getHours()).padStart(2, "0");
       const mm = String(now.getMinutes()).padStart(2, "0");
       const ss = String(now.getSeconds()).padStart(2, "0");
       liveClockEl.textContent = `${hh}:${mm}:${ss} WIB`;
-      liveDateTextEl.textContent = `Hari ini (perangkat): ${formatDisplayDate(now)}`;
+      liveDateTextEl.textContent = formatDisplayDate(now);
     }
 
-    // Populate Dropdown Selector
     function renderDropdown() {
       nightSelectEl.innerHTML = SCHEDULE_DATA.map((item, idx) => {
-        const displayDate = formatDisplayDate(getShiftedDateObj(item.date));
-        return `<option value="${idx}">${item.night} — ${displayDate}</option>`;
+        const dateStr = formatDisplayDate(getShiftedDate(item.date));
+        return `<option value="${idx}">${item.night} — ${dateStr}</option>`;
       }).join("");
       nightSelectEl.value = String(selectedIndex);
     }
 
-    // Render Hero & Tomorrow Cards
-    function renderMainView() {
+    function renderMain() {
       const current = SCHEDULE_DATA[selectedIndex];
-      const currentDate = formatDisplayDate(getShiftedDateObj(current.date));
+      const currentDate = formatDisplayDate(getShiftedDate(current.date));
 
-      // Update Preview Banner
       if (isOutOfRange) {
         previewBannerEl.classList.remove("hidden");
-        const firstDateStr = formatDisplayDate(getShiftedDateObj(SCHEDULE_DATA[0].date));
-        previewBannerTextEl.innerHTML = `<strong>Mode Pratinjau (Di luar rentang Ramadan 2027)</strong> — Menampilkan ${current.night} (${currentDate}). Default awal: ${firstDateStr}.`;
+        previewBannerTextEl.innerHTML = `<strong>Pratinjau / Belum Masuk Ramadan</strong> — Menampilkan ${current.night} (${currentDate}).`;
       } else {
         previewBannerEl.classList.add("hidden");
       }
 
-      isbatStatusBadgeEl.textContent = isbatOffsetDays === 1
+      isbatBadgeEl.textContent = isbatOffsetDays === 1
         ? "1 Ramadan: 9 Feb 2027 (+1 Hari)"
         : "1 Ramadan: 8 Feb 2027";
 
-      // Today Hero
       todayNightBadgeEl.textContent = current.night;
       todayDateDisplayEl.textContent = currentDate;
 
-      todayNamesGridEl.innerHTML = current.members.map((rawMember, i) => {
-        const { name, house } = parseMember(rawMember);
+      todayNamesGridEl.innerHTML = current.members.map((raw, i) => {
+        const { name, house } = parseMember(raw);
         return `
-          <div class="name-pill rounded-2xl px-4 py-6 sm:py-8 flex flex-col items-center justify-center shadow-lg">
-            <span class="text-xs font-bold uppercase tracking-widest gold-text/90 mb-2">
+          <div class="name-card-today rounded-2xl px-4 py-5 sm:py-7 flex flex-col items-center justify-center">
+            <span class="text-[11px] font-bold uppercase tracking-widest text-[#F3E5AB]/85 mb-1.5">
               Petugas ${i + 1}
             </span>
-            <p class="text-3xl sm:text-4xl lg:text-[2.6rem] font-extrabold text-white leading-tight tracking-tight">
+            <p class="text-2xl sm:text-3xl font-extrabold text-white leading-tight tracking-tight">
               ${escapeHtml(name)}
             </p>
             ${house ? `
-              <span class="mt-3 inline-block px-3.5 py-1 rounded-full bg-[#D4AF37]/20 border border-[#D4AF37]/50 text-sm sm:text-base font-bold text-[#F3E5AB]">
-                ${escapeHtml(house)}
+              <span class="mt-2.5 inline-block px-3 py-0.5 rounded-full bg-[#D4AF37]/25 border border-[#D4AF37]/60 text-xs sm:text-sm font-bold text-[#F3E5AB]">
+                Rumah ${escapeHtml(house)}
               </span>
             ` : ""}
           </div>
         `;
       }).join("");
 
-      // Tomorrow Card
-      const nextItem = SCHEDULE_DATA[selectedIndex + 1];
-      if (nextItem) {
-        const nextDate = formatDisplayDate(getShiftedDateObj(nextItem.date));
-        tomorrowMetaEl.textContent = `${nextItem.night} • ${nextDate}`;
-        tomorrowNamesGridEl.innerHTML = nextItem.members.map((rawMember) => {
-          const { name, house } = parseMember(rawMember);
+      // Tomorrow card
+      const next = SCHEDULE_DATA[selectedIndex + 1];
+      if (next) {
+        const nextDate = formatDisplayDate(getShiftedDate(next.date));
+        tomorrowMetaEl.textContent = `${next.night} • ${nextDate}`;
+        tomorrowNamesGridEl.innerHTML = next.members.map((raw) => {
+          const { name, house } = parseMember(raw);
           return `
-            <div class="rounded-2xl bg-[#072622]/75 border border-white/10 px-4 py-4 flex flex-col items-center sm:items-start text-center sm:text-left">
-              <p class="text-xl sm:text-2xl font-bold text-white leading-snug">
-                ${escapeHtml(name)}
-              </p>
-              ${house ? `<span class="mt-1 text-xs sm:text-sm font-semibold gold-text">${escapeHtml(house)}</span>` : ""}
+            <div class="flex items-center justify-between gap-2 rounded-xl bg-[#F4F7F6] border border-[#0E4D45]/10 px-3.5 py-2.5">
+              <span class="text-sm sm:text-base font-bold text-[#0B3B35]">${escapeHtml(name)}</span>
+              ${house ? `<span class="text-xs font-bold text-[#0E4D45] bg-[#D4AF37]/25 px-2.5 py-0.5 rounded-full whitespace-nowrap">${escapeHtml(house)}</span>` : ""}
             </div>
           `;
         }).join("");
       } else {
         tomorrowMetaEl.textContent = "Akhir Jadwal Ramadan 2027";
         tomorrowNamesGridEl.innerHTML = `
-          <div class="md:col-span-3 rounded-2xl bg-[#072622]/60 border border-[#D4AF37]/30 px-5 py-6 text-center text-emerald-100/90">
-            <p class="text-lg font-bold gold-text mb-1">Selamat Menyongsong Hari Raya Idul Fitri 1448 H</p>
-            <p class="text-sm">Jadwal piket jaburan telah selesai pada ${escapeHtml(current.night)}.</p>
+          <div class="rounded-xl bg-[#FFF9E6] border border-[#D4AF37]/50 p-4 text-center">
+            <p class="text-sm font-bold text-[#5C4600]">Selamat Menyongsong Idul Fitri 1448 H</p>
+            <p class="text-xs text-[#5C4600]/80 mt-1">Jadwal piket jaburan selesai pada ${escapeHtml(current.night)}.</p>
           </div>
         `;
       }
 
-      // Update Prev/Next button states
       prevBtn.disabled = selectedIndex === 0;
       prevBtn.classList.toggle("opacity-40", selectedIndex === 0);
       nextBtn.disabled = selectedIndex === SCHEDULE_DATA.length - 1;
       nextBtn.classList.toggle("opacity-40", selectedIndex === SCHEDULE_DATA.length - 1);
 
-      // Sync dropdown value
       nightSelectEl.value = String(selectedIndex);
-
-      // Highlight active row in table
-      renderTable(searchInput.value);
+      renderList(searchInput.value);
     }
 
-    // Render Full 30-Night Table with Search Filter
-    function renderTable(query = "") {
+    function renderList(query = "") {
       const q = query.trim().toLowerCase();
       const filtered = SCHEDULE_DATA.map((item, idx) => ({ ...item, idx })).filter((item) => {
         if (!q) return true;
-        const dateStr = formatDisplayDate(getShiftedDateObj(item.date)).toLowerCase();
-        const combined = `${item.night} ${dateStr} ${item.members.join(" ")}`.toLowerCase();
-        return combined.includes(q);
+        const dateStr = formatDisplayDate(getShiftedDate(item.date)).toLowerCase();
+        return `${item.night} ${dateStr} ${item.members.join(" ")}`.toLowerCase().includes(q);
       });
 
-      searchResultCount.textContent = q
-        ? `Ditemukan ${filtered.length} malam untuk "${query.trim()}"`
-        : `Menampilkan ${filtered.length} malam`;
+      searchCount.textContent = `${filtered.length} malam`;
 
       if (filtered.length === 0) {
-        scheduleTableBody.innerHTML = `
-          <tr>
-            <td colspan="5" class="py-8 px-4 text-center text-emerald-200/75">
-              Tidak ada jadwal yang cocok dengan pencarian "<strong>${escapeHtml(query)}</strong>".
-            </td>
-          </tr>
+        scheduleList.innerHTML = `
+          <div class="md:col-span-2 py-6 text-center text-sm text-[#0E4D45]/75">
+            Tidak ditemukan jadwal untuk "<strong>${escapeHtml(query)}</strong>".
+          </div>
         `;
         return;
       }
 
-      scheduleTableBody.innerHTML = filtered.map((item) => {
-        const isSelected = item.idx === selectedIndex;
-        const dateStr = formatDisplayDate(getShiftedDateObj(item.date));
-        const rowClass = isSelected
-          ? "bg-[#D4AF37]/20 text-white font-semibold"
-          : "hover:bg-white/5 text-emerald-50/90";
-
+      scheduleList.innerHTML = filtered.map((item) => {
+        const isActive = item.idx === selectedIndex;
+        const dateStr = formatDisplayDate(getShiftedDate(item.date));
         return `
-          <tr data-index="${item.idx}" class="${rowClass} transition cursor-pointer">
-            <td class="py-3 px-4 whitespace-nowrap font-bold ${isSelected ? "text-[#F3E5AB]" : "gold-text"}">
-              ${escapeHtml(item.night)}
-            </td>
-            <td class="py-3 px-4 whitespace-nowrap">${escapeHtml(dateStr)}</td>
-            <td class="py-3 px-4">${escapeHtml(item.members[0])}</td>
-            <td class="py-3 px-4">${escapeHtml(item.members[1])}</td>
-            <td class="py-3 px-4">${escapeHtml(item.members[2])}</td>
-          </tr>
+          <button type="button" data-index="${item.idx}" class="text-left rounded-2xl p-3.5 border transition cursor-pointer ${
+            isActive
+              ? "bg-[#0B3B35] text-white border-[#D4AF37] shadow-md"
+              : "bg-[#F4F7F6] hover:bg-[#E8EFED] text-[#0B3B35] border-[#0E4D45]/15"
+          }">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-xs font-extrabold uppercase tracking-wider ${isActive ? "text-[#F3E5AB]" : "text-[#0E4D45]"}">
+                ${escapeHtml(item.night)}
+              </span>
+              <span class="text-[11px] font-semibold ${isActive ? "text-emerald-100/85" : "text-[#0E4D45]/70"}">
+                ${escapeHtml(dateStr)}
+              </span>
+            </div>
+            <div class="flex flex-wrap gap-1.5">
+              ${item.members.map((m) => `
+                <span class="text-xs font-semibold px-2.5 py-1 rounded-lg ${
+                  isActive ? "bg-white/15 text-white" : "bg-white text-[#0B3B35] border border-[#0E4D45]/10"
+                }">
+                  ${escapeHtml(m)}
+                </span>
+              `).join("")}
+            </div>
+          </button>
         `;
       }).join("");
     }
 
-    // Event Listeners
+    // Events
     prevBtn.addEventListener("click", () => {
       if (selectedIndex > 0) {
         selectedIndex -= 1;
-        renderMainView();
+        renderMain();
       }
     });
 
     nextBtn.addEventListener("click", () => {
       if (selectedIndex < SCHEDULE_DATA.length - 1) {
         selectedIndex += 1;
-        renderMainView();
+        renderMain();
       }
     });
 
     nightSelectEl.addEventListener("change", (e) => {
       selectedIndex = Number(e.target.value);
-      renderMainView();
+      renderMain();
     });
 
     todayBtn.addEventListener("click", () => {
       selectedIndex = detectTodayIndex();
-      renderMainView();
+      renderMain();
     });
 
     isbatToggle.addEventListener("change", (e) => {
       isbatOffsetDays = e.target.checked ? 1 : 0;
       renderDropdown();
-      renderMainView();
+      renderMain();
     });
 
-    // Toggle Accordion
     toggleScheduleBtn.addEventListener("click", () => {
-      const isHidden = schedulePanel.classList.contains("hidden");
-      schedulePanel.classList.toggle("hidden", !isHidden);
-      toggleScheduleBtn.setAttribute("aria-expanded", String(isHidden));
-      toggleChevron.classList.toggle("rotate-180", isHidden);
-      toggleLabel.textContent = isHidden ? "Tutup Tabel" : "Buka Tabel";
+      const willOpen = schedulePanel.classList.contains("hidden");
+      schedulePanel.classList.toggle("hidden", !willOpen);
+      toggleScheduleBtn.setAttribute("aria-expanded", String(willOpen));
+      toggleChevron.classList.toggle("rotate-180", willOpen);
     });
 
-    // Search input
-    searchInput.addEventListener("input", (e) => {
-      renderTable(e.target.value);
-    });
+    searchInput.addEventListener("input", (e) => renderList(e.target.value));
 
-    // Click row in full schedule table to jump to that night
-    scheduleTableBody.addEventListener("click", (e) => {
-      const row = e.target.closest("tr[data-index]");
-      if (row) {
-        selectedIndex = Number(row.getAttribute("data-index"));
-        renderMainView();
+    scheduleList.addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-index]");
+      if (btn) {
+        selectedIndex = Number(btn.getAttribute("data-index"));
+        renderMain();
         window.scrollTo({ top: 0, behavior: "smooth" });
       }
     });
 
-    // Keyboard shortcuts (Left/Right arrows when not typing in search)
-    document.addEventListener("keydown", (e) => {
-      if (document.activeElement === searchInput) return;
-      if (e.key === "ArrowLeft" && selectedIndex > 0) {
-        selectedIndex -= 1;
-        renderMainView();
-      } else if (e.key === "ArrowRight" && selectedIndex < SCHEDULE_DATA.length - 1) {
-        selectedIndex += 1;
-        renderMainView();
-      }
-    });
-
-    // Initialize App
-    function init() {
-      updateClock();
-      setInterval(updateClock, 1000);
-      selectedIndex = detectTodayIndex();
-      renderDropdown();
-      renderMainView();
-    }
-
-    init();
+    // Init
+    updateClock();
+    setInterval(updateClock, 1000);
+    selectedIndex = detectTodayIndex();
+    renderDropdown();
+    renderMain();
   </script>
 </body>
 </html>
